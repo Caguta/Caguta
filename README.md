@@ -8,7 +8,7 @@ With over 15 years of industrial experience, I build practical software for indu
 
 ### EntryWatch
 
-**Early version available on Google Play.**
+**Early version available on [Google Play](https://play.google.com/store/apps/details?id=com.brope.entrywatch).**
 
 Offline-first mobile application for confined space entry management, personnel accountability and operational safety documentation.
 
