@@ -20,6 +20,8 @@ Modular workforce scheduling and crew management platform, designed around an in
 
 `TypeScript` · `React` · `Cloudflare Workers` · `D1` · `Hono`
 
+[Project showcase](https://github.com/Caguta/techtrack-showcase)
+
 ### KNOTIC
 
 Equipment inventory and inspection management for rope access professionals.
