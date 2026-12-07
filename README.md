@@ -12,7 +12,7 @@ Offline-first mobile application for confined space entry management, personnel 
 
 `Flutter` · `Dart` · `Riverpod` · `SQLite`
 
-[entrywatch.app](https://entrywatch.app)
+[Product website](https://entrywatch.app) · [Project showcase](https://github.com/Caguta/entrywatch-showcase)
 
 ### TechTrack
 
