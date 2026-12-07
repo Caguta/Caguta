@@ -8,6 +8,8 @@ With over 15 years of industrial experience, I build practical software for indu
 
 ### EntryWatch
 
+**Early version available on Google Play.**
+
 Offline-first mobile application for confined space entry management, personnel accountability and operational safety documentation.
 
 `Flutter` · `Dart` · `Riverpod` · `SQLite`
