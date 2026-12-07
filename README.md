@@ -1,16 +1,56 @@
-## Hi there 👋
+# Engineering meets software.
 
-<!--
-**Caguta/Caguta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Burak, a mechanical engineer, industrial safety professional and independent software builder based in Cardiff, Wales.
 
-Here are some ideas to get you started:
+With over 15 years of industrial experience, I build practical software for industries that are often overlooked by mainstream technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### EntryWatch
+
+Offline-first mobile application for confined space entry management, personnel accountability and operational safety documentation.
+
+`Flutter` · `Dart` · `Riverpod` · `SQLite`
+
+[entrywatch.app](https://entrywatch.app)
+
+### TechTrack
+
+Modular workforce scheduling and crew management platform, designed around an industry-neutral core with specialised trade extensions.
+
+`TypeScript` · `React` · `Cloudflare Workers` · `D1` · `Hono`
+
+### KNOTIC
+
+Equipment inventory and inspection management for rope access professionals.
+
+`Flutter` · `Dart`
+
+## Technology
+
+| Area | Tools |
+| --- | --- |
+| Mobile | Flutter, Dart, Riverpod, SQLite |
+| Web | TypeScript, React, Vite, Tailwind CSS |
+| Backend | Cloudflare Workers, D1, Hono, Drizzle |
+| Testing | Vitest, Playwright, Flutter Test |
+| Development | Python, Linux, Git, AI coding agents |
+
+## Currently exploring
+
+- Multi-agent software engineering workflows
+- Offline-first application architecture
+- AI-assisted development and automated testing
+- Self-hosted AI agents and infrastructure
+- Digital transformation of industrial workflows
+
+## Professional background
+
+- Mechanical Engineering
+- IRATA Level 3 Rope Access Supervisor
+- Confined Space Specialist
+- Director at Brope Access Solutions Ltd
+
+---
+
+*Building useful software for real-world problems.*
